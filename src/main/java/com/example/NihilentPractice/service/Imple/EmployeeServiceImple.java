@@ -64,6 +64,11 @@ public class EmployeeServiceImple  implements EmployeeService {
         }
 
         return employeeRequestDto;
+
+//        Employee employee = employeeRepository.findById(empId)
+//                .orElseThrow(()-> new ResourceNotFoundException("Employee not found with id " + empId));
+//
+//        return modelMapper.map(employee, EmployeeResponseDto.class);
     }
 
     @Override
